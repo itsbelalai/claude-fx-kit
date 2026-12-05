@@ -1,0 +1,2 @@
+Put your video here, named my-video.mp4 (or change "video" in edit.json).
+A vertical 9:16 talking video works best.

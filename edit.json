@@ -1,0 +1,7 @@
+{
+  "video": "my-video.mp4",
+  "accent": "#FF6A00",
+  "effects": [
+    {"effect": "pop-out", "at": 0.3, "duration": 2.5}
+  ]
+}

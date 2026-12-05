@@ -1,0 +1,19 @@
+{
+  "name": "claude-fx-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "20 video effects for vertical videos, built with Claude Code and Remotion. No After Effects.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts MyEdit out/my-edit.mp4",
+    "gallery": "remotion render src/index.ts Gallery out/gallery.mp4",
+    "cutout": "python3 scripts/cutout.py"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.300",
+    "@remotion/media-utils": "4.0.300",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.300"
+  }
+}
