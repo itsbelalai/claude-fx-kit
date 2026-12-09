@@ -1,5 +1,7 @@
 # Claude FX Kit: 20 video effects, no After Effects
 
+**بالعربي:** [README.ar.md](README.ar.md)
+
 These are the effects from my video, plus 10 more I didn't show. **Claude Code built every one.** They're code, so they run on your own video, on your computer, and you change them in plain words.
 
 | | | | |
